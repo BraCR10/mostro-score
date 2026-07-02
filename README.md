@@ -149,7 +149,7 @@ DEFAULT_RELAY=wss://relay.mostro.network
 
 ## Documentation
 
-- [Reputation System Specification](specs/reputation_system_v1.md) - Detailed explanation of the reputation system design and formulas
+- [Reputation Metrics Book](book/src/overview.md) - Sectioned reference for every metric: data source, computation, and trust rationale
 - [Protocol Documentation](https://mostro.network/protocol/other_events.html) - Mostro event structures and protocol details
   - [Development Fee Events](https://mostro.network/protocol/other_events.html#development-fee) - Kind 8383 event structure used for calculating instance age
 
@@ -177,7 +177,7 @@ The reputation system makes exit scams economically unfeasible:
 3. **Sunk Cost**: The reputation becomes a valuable asset that takes effort to build
 4. **Economic Incentive**: Long-term fee earnings from legitimate operation exceed one-time scam profits
 
-For detailed economic analysis, see [specs/reputation_system_v1.md](specs/reputation_system_v1.md).
+For detailed economic analysis, see the [Reputation Metrics Book](book/src/overview.md).
 
 ## Contributing
 

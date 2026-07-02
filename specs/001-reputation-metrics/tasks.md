@@ -27,9 +27,9 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 **Purpose**: Scaffold the mdBook project
 
-- [ ] T001 Create `book/` directory structure (`book/src/`) per plan.md Project Structure
-- [ ] T002 [P] Write `book/book.toml` — title "Mostro Score", mirror `protocol/book.toml` fields (authors, `git-repository-url = "https://github.com/MostroP2P/mostro-score"`, `edit-url-template`)
-- [ ] T003 [P] Write `justfile` with `init`/`build`/`serve` recipes, pinning `mdbook` 0.4.37 and `mdbook-admonish` 1.15.0 (mirror `protocol/justfile`)
+- [x] T001 Create `book/` directory structure (`book/src/`) per plan.md Project Structure
+- [x] T002 [P] Write `book/book.toml` — title "Mostro Score", mirror `protocol/book.toml` fields (authors, `git-repository-url = "https://github.com/MostroP2P/mostro-score"`, `edit-url-template`)
+- [x] T003 [P] Write `justfile` with `init`/`build`/`serve` recipes, pinning `mdbook` 0.4.37 and `mdbook-admonish` 1.15.0 (mirror `protocol/justfile`)
 
 ---
 
@@ -39,9 +39,9 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 **⚠️ CRITICAL**: No metric page (Phase 3+) should be written until T004 exists, since every page's Data Source field links back to it
 
-- [ ] T004 Write `book/src/data_sources.md` — canonical reference for kind `8383`/`38383`/`38384`/`38386` event shapes and required tags, per data-model.md's Event Source entity
-- [ ] T005 Write `book/src/overview.md` — Home page: purpose, audience (trader primary, contributor/reviewer secondary), scope summary, links to data_sources.md and non_goals.md
-- [ ] T006 Write `book/src/SUMMARY.md` skeleton listing all 13 pages grouped by category (Historical Reputation / Activity & Liveness / New Signals), even before every page exists
+- [x] T004 Write `book/src/data_sources.md` — canonical reference for kind `8383`/`38383`/`38384`/`38386` event shapes and required tags, per data-model.md's Event Source entity
+- [x] T005 Write `book/src/overview.md` — Home page: purpose, audience (trader primary, contributor/reviewer secondary), scope summary, links to data_sources.md and non_goals.md
+- [x] T006 Write `book/src/SUMMARY.md` skeleton listing all 13 pages grouped by category (Historical Reputation / Activity & Liveness / New Signals), even before every page exists
 
 **Checkpoint**: Shared reference ready — metric pages can now be written
 
@@ -55,11 +55,11 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 ### Implementation for User Story 1
 
-- [ ] T007 [P] [US1] Write `book/src/longevity.md` (first-seen, days-active — source: oldest kind `8383`)
-- [ ] T008 [P] [US1] Write `book/src/cumulative_performance.md` (successful trade count, total volume — source: kind `38383` `s=success`)
-- [ ] T009 [P] [US1] Write `book/src/trade_statistics.md` (min/max/mean/median, median as primary reference per Constitution Principle I)
-- [ ] T010 [P] [US1] Write `book/src/liveness.md` (last successful trade, days-since-last-trade, recent-activity 7/30/90d windows)
-- [ ] T011 [P] [US1] Write `book/src/activity_consistency.md` (active days and max inactive gap within a 30-day window)
+- [x] T007 [P] [US1] Write `book/src/longevity.md` (first-seen, days-active — source: oldest kind `8383`)
+- [x] T008 [P] [US1] Write `book/src/cumulative_performance.md` (successful trade count, total volume — source: kind `38383` `s=success`)
+- [x] T009 [P] [US1] Write `book/src/trade_statistics.md` (min/max/mean/median, median as primary reference per Constitution Principle I)
+- [x] T010 [P] [US1] Write `book/src/liveness.md` (last successful trade, days-since-last-trade, recent-activity 7/30/90d windows)
+- [x] T011 [P] [US1] Write `book/src/activity_consistency.md` (active days and max inactive gap within a 30-day window)
 
 **Checkpoint**: User Story 1 complete — the book fully documents mostro-score's current live behavior, independent of US2/US3
 
@@ -73,11 +73,11 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 ### Implementation for User Story 2
 
-- [ ] T012 [P] [US2] Write `book/src/trade_size_consistency.md` (standard deviation vs. median, source: same successful-order events as T009)
-- [ ] T013 [P] [US2] Write `book/src/dispute_signals.md` (dispute frequency, source: kind `38386`)
-- [ ] T014 [P] [US2] Write `book/src/rating_signals.md` (rating coverage/average for frequent traders, source: kind `38384`)
-- [ ] T015 [P] [US2] Write `book/src/fiat_breakdown.md` (currency breakdown, source: `f` tag on kind `38383`)
-- [ ] T016 [P] [US2] Write `book/src/payment_method_breakdown.md` (payment method breakdown, source: `pm` tag on kind `38383`)
+- [x] T012 [P] [US2] Write `book/src/trade_size_consistency.md` (standard deviation vs. median, source: same successful-order events as T009)
+- [x] T013 [P] [US2] Write `book/src/dispute_signals.md` (dispute frequency, source: kind `38386`)
+- [x] T014 [P] [US2] Write `book/src/rating_signals.md` (rating coverage/average for frequent traders, source: kind `38384`)
+- [x] T015 [P] [US2] Write `book/src/fiat_breakdown.md` (currency breakdown, source: `f` tag on kind `38383`)
+- [x] T016 [P] [US2] Write `book/src/payment_method_breakdown.md` (payment method breakdown, source: `pm` tag on kind `38383`)
 
 **Checkpoint**: User Stories 1 AND 2 both complete — full metric set (existing + new) documented
 
@@ -91,8 +91,8 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 ### Implementation for User Story 3
 
-- [ ] T017 [US3] Write `book/src/non_goals.md` (dispute resolution logic, mandatory JSON output, manual rating input — all three from spec.md FR-004)
-- [ ] T018 [US3] Finalize `book/src/SUMMARY.md` — replace the T006 skeleton with real links to all 13 pages, correctly grouped (depends on T007-T017 all existing)
+- [x] T017 [US3] Write `book/src/non_goals.md` (dispute resolution logic, mandatory JSON output, manual rating input — all three from spec.md FR-004)
+- [x] T018 [US3] Finalize `book/src/SUMMARY.md` — replace the T006 skeleton with real links to all 13 pages, correctly grouped (depends on T007-T017 all existing)
 
 **Checkpoint**: All user stories independently functional — book is feature-complete per spec.md
 
@@ -102,10 +102,10 @@ Single project, docs-only addition: `book/` at repository root (`local/mostro-sc
 
 **Purpose**: Confirm the book actually satisfies spec.md before this feature is considered done
 
-- [ ] T019 Run `book/` build per quickstart.md (`mdbook build`, zero errors/broken links)
-- [ ] T020 [P] Verify no `book/src/*.md` content page exceeds ~150 lines (spec.md FR-005 / plan.md Constraints)
-- [ ] T021 Delete `specs/reputation_system_v1.md` and grep the repo for any remaining references to it (spec.md FR-006) — do this LAST, only once T007-T018 confirm full content coverage
-- [ ] T022 Self-check every FR-001..FR-008 and SC-001..SC-004 from spec.md against the finished `book/` content, per quickstart.md's Content Acceptance Check
+- [x] T019 Run `book/` build per quickstart.md (`mdbook build`, zero errors/broken links)
+- [x] T020 [P] Verify no `book/src/*.md` content page exceeds ~150 lines (spec.md FR-005 / plan.md Constraints)
+- [x] T021 Delete `specs/reputation_system_v1.md` and grep the repo for any remaining references to it (spec.md FR-006) — do this LAST, only once T007-T018 confirm full content coverage
+- [x] T022 Self-check every FR-001..FR-008 and SC-001..SC-004 from spec.md against the finished `book/` content, per quickstart.md's Content Acceptance Check
 
 ---
 
