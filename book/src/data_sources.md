@@ -53,6 +53,12 @@ highest-`created_at` (most recent) event per order ID.
 **Ordering rule**: after dedup, the remaining events **MUST** be ordered by
 `created_at` before being grouped into any time bucket or window.
 
+**Malformed event rule**: an event of this kind that is missing a required
+tag, or has a tag value that doesn't parse (e.g. a non-numeric `amt`), MUST
+be ignored safely rather than crashing or corrupting other metrics — but it
+MUST also be surfaced (counted and logged), never silently dropped. This
+applies to every metric on this page that reads kind `38383` events.
+
 **Used by**: [Cumulative Performance](./cumulative_performance.md),
 [Trade Statistics](./trade_statistics.md),
 [Trade-Size Consistency](./trade_size_consistency.md),
