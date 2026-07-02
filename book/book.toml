@@ -1,0 +1,10 @@
+[book]
+authors = ["MostroP2P"]
+language = "en"
+multilingual = false
+src = "src"
+title = "Mostro Score"
+
+[output.html]
+git-repository-url = "https://github.com/MostroP2P/mostro-score"
+edit-url-template = "https://github.com/MostroP2P/mostro-score/edit/main/{path}"
